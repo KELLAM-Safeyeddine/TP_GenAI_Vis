@@ -1,0 +1,37 @@
+# Environnements et caches Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Données téléchargées automatiquement par les notebooks
+.data/
+.cache/
+.cache_modeles/
+checkpoints/
+runs/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Secrets, fichiers temporaires et configuration locale
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.tmp
+*.log
+*.bak
+~$*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
