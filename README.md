@@ -1,6 +1,6 @@
 # Travaux pratiques — IA générative Visuelle
 
-Nous étudions les principales familles de modèles génératifs visuels, de l’estimation de distributions à la génération d’images par réseaux de neurones. Les quatre TP relient formulation probabiliste, apprentissage, échantillonnage et analyse des résultats.
+Nous étudions les principales familles de modèles génératifs visuels, de l’estimation de distributions à la génération d’images par réseaux de neurones. Les cinq TP relient formulation probabiliste, apprentissage, échantillonnage et analyse des résultats.
 
 ## TP1 — Introduction aux modèles génératifs
 
@@ -33,6 +33,12 @@ Nous construisons un Mini-StyleGAN sur MNIST avec mapping Z→W, constante appri
 Nous implémentons le calendrier linéaire de bruit, le processus direct et un U-Net conditionné par embeddings temporels sinusoïdaux. Nous entraînons la prédiction du bruit sur MNIST et générons des images par processus inverse. Deux expériences avec T=100 et T=300 permettent d’étudier les pertes, le signal terminal résiduel, les trajectoires de débruitage et le coût d’échantillonnage.
 
 [Consulter le notebook TP4](TP4/TP4.ipynb)
+
+## TP5 — DDIM Score Based
+
+Nous comparons l’échantillonnage DDPM et DDIM sur MNIST en faisant varier le nombre d’étapes et le paramètre η. Nous étudions le déterminisme, l’interpolation sphérique et l’inversion DDIM, puis le lien entre prédiction du bruit et score par denoising score matching sur des données 2D et des images. Enfin, nous comparons la SDE inverse, l’ODE de probabilité et un schéma prédicteur–correcteur à budget égal d’évaluations du réseau.
+
+[Consulter le notebook TP5](TP5/TP_DDIM_Score_Based.ipynb)
 
 ## Auteurs
 
